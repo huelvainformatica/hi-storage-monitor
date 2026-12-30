@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "es.huelvainformatica.storagemonitor",
+    "Name": "HI Storage Monitor",
+    "Description": "Almacenamiento local, Hetzner Storage Box y Google Drive",
+    "Icon": "drive-harddisk",
+    "Category": "System Information",
+    "Version": "0.5.0",
+    "License": "Proprietary",
+    "Authors": [{"Name": "Huelva Informática"}]
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
